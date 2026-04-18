@@ -15,13 +15,6 @@ h1 {
   color: #ccc;
 }
 
-/* img{
-    width: 50px;
-    height: 50px;
-    margin-left: 15px;
-    color: white;
-} */
-
 .container {
   column-width: 250px; 
     column-gap: 20px;
