@@ -1,7 +1,13 @@
 body {
-  background-color: #141414; /* Estilo Netflix */
+  background-color: #0c0c0c; 
   margin: 0;
   padding: 20px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 h1 {
@@ -9,10 +15,19 @@ h1 {
   color: #ccc;
 }
 
+/* img{
+    width: 50px;
+    height: 50px;
+    margin-left: 15px;
+    color: white;
+} */
+
 .container {
-  column-count: 4; /* Define o número de colunas */
-  column-gap: 20px;
-  width: 100%;
+  column-width: 250px; 
+    column-gap: 20px;
+    width: 100%;
+    max-width: 1200px; 
+    margin: 0 auto;
 }
 
 .tituloFilme {
@@ -47,3 +62,4 @@ hr {
   border-top: 1px solid #444;
   margin-top: 10px;
 }
+
